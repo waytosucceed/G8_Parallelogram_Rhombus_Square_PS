@@ -1,0 +1,147 @@
+{
+  "heading": "G8_Parallelogram, Rhombus, Square",
+  "topics": [
+    {
+      "heading": "Parallelogram, Rhombus, Square",
+      "questions": [
+
+  {
+    "questionNo": 1,
+    "question": [
+      "Find the value of the pronumeral in the given quadrilateral:<br><img src='./assests/images/question/1.png' width = '30%'><br>a° = ______°"
+    ],
+    "input": [""],
+    "answer": ["69"]
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Find the value of the pronumerals in the given quadrilateral:<br><img src='./assests/images/question/2.png' width = '30%'><br>a° = ______°<br>b° = ______°"
+    ],
+    "input": ["", ""],
+    "answer": ["58", "122"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Determine the missing values by applying the properties of the given quadrilateral.<br><img src='./assests/images/question/3.png' width = '30%'><br>a° = ______°<br>b = ______cm"
+    ],
+    "input": ["", ""],
+    "answer": ["75", "6"]
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Determine the missing values by applying the properties of the given quadrilateral.<br><img src='./assests/images/question/5.png' width = '30%'><br>a = ______<br>b = ______cm"
+    ],
+    "input": ["", ""],
+    "answer": ["59", "5"]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Write the missing value in the box:<br><img src='./assests/images/question/7.png' width = '30%'><br>a° = ______°"
+    ],
+    "input": [""],
+    "answer": ["60"]
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Write the missing value in the box:<br><img src='./assests/images/question/9.png' width = '30%'><br>a° = ______°"
+    ],
+    "input": [""],
+    "answer": ["45"]
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Use what you know about quadrilaterals to determine the missing values.<br><img src='./assests/images/question/15.png' width = '30%'><br>a = ______°<br>b = ______cm"
+    ],
+    "input": ["", ""],
+    "answer": ["90", "4"]
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Use what you know about quadrilaterals to determine the missing values.<br><img src='./assests/images/question/17.png' width = '30%'><br>a = ______°<br>b = ______cm"
+    ],
+    "input": ["", ""],
+    "answer": ["90", "5"]
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Is the given parallelogram a rhombus?"
+    ],
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/19.png"
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Is the given parallelogram a rhombus?"
+    ],
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/20.png"
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Check whether the following parallelogram is a rhombus or not:"
+    ],
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/21.png"
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Check whether the following parallelogram is a square or not:"
+    ],
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/11.png"
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Is the given parallelogram a square ?"
+    ],
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/12.png"
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "If the given figure is a square, determine the missing value.<br><img src='./assests/images/question/13.png' width = '30%'><br>a° = ______°"
+    ],
+    "input": [""],
+    "answer": ["90"]
+  }
+
+
+]
+
+
+    }
+  ]
+}
